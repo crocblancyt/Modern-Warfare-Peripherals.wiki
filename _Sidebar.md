@@ -6,3 +6,4 @@ Peripherals
 - [APS Trophy](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/APS-Trophy)
 - [MAWS](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/MAWS-(Missile-Approach-Warning-System))
 - [Weapons Manager](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/Weapons-Manager)
+- [Gyro Module](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Gyro-Module)
