@@ -8,14 +8,12 @@ local mount = peripheral.find("cannon_mount")
 ### get angles
 ```lua
 local pitch = mount.getPitch()
-local yaw = mount.getYaw()
 ```
 
 ### set angles
 ```lua
 mount.setPitch(0)
 mount.setYaw(0)
--- only for auto cannons
 ```
 
 ### assembly
