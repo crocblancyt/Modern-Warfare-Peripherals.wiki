@@ -1,7 +1,7 @@
 # Gyro Module
 ## How to load
 ```lua
-local gyro = peripheral.find("gyro")
+local gyro = peripheral.find("gyro_module")
 ```
 
 ## Functions
