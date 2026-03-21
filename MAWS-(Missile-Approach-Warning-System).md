@@ -7,7 +7,8 @@ local maws = peripheral.find("maws")
 ## Functions
 ### detect
 ```lua
-local missiles = maws.detect(100) -- max range is 100 blocks
+-- max range is 100 blocks
+local missiles = maws.detect(100) -- detects missile motors for 3s since launch, or IR seekers all the time
 
 missiles:
 {
