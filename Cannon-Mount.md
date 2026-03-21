@@ -27,7 +27,7 @@ local elevation = mount.getMaxElevate()
 ### assembly
 ```lua
 mount.assemble()
--- or the opposite
+-- or
 mount.disassemble()
 ```
 
