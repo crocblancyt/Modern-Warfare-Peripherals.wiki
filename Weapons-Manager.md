@@ -7,24 +7,42 @@ local manager = peripheral.find("weapons_manager")
 ## Functions
 ### scan
 ```lua
-local payload = manager.scan() -- same range as the ripple block
+local weapons = manager.scan() -- same range as the ripple block (7 blocks)
 
-payload: 
-{
-  [id] = {uuid, ...}, -- id is the missile type
-  ...
+weapons : {
+   LuaMissile or LuaCROWS or LuaTGP,
+   ...
 }
-```
 
-### setRotation
-```lua
-local uuid = ...
-local yaw, pitch = 0, 0
-manager.setRotation(uuid, yaw, pitch)
-```
+LuaMissile : {
+   isMissile() -> true
+   getUUID() -> string
+   getMissileId() -> string
+   launch()
+}
 
-### fire
-```lua
-local uuid = ...
-manager.fire(uuid)
+LuaCROWS : {
+   isCROWS() -> true
+   getUUID() -> string
+   fire()
+   turnX(x: number) -- in half degrees
+   turnY(y: number) -- in half degrees
+   getPosition() -> {x: number, y: number, z: number}
+   getBelt() -> number
+}
+
+LuaTGP : {
+   isTGP() -> true
+   getUUID() -> string
+   turnX(x: number) -- in half degrees
+   turnY(y: number) -- in half degrees
+   getPosition() -> {x: number, y: number, z: number}
+
+   setMode(mode: string)
+   getMode() -> string
+   getModes() -> {"none", "INR", "LSRCH"}
+
+   setLazeState(state: boolean)
+   getLazeState() -> boolean
+}
 ```
