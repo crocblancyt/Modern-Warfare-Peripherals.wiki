@@ -5,20 +5,30 @@ local mount = peripheral.find("cannon_mount")
 ```
 
 ## Functions
-### get angles
+### getting angles
 ```lua
 local pitch = mount.getPitch()
+local yaw = mount.getYaw()
 ```
 
-### set angles
+### setting angles
 ```lua
-mount.setPitch(0)
-mount.setYaw(0)
+--> [!] only works with autocannons, will throw an error otherwise
+mount.setPitch(0) -- from max depression to max elevation
+mount.setYaw(0) -- no limits
+```
+
+### getting limits
+```lua
+local depression = mount.getMaxDepress()
+local elevation = mount.getMaxElevate()
 ```
 
 ### assembly
 ```lua
-mount.assemble(true) -- true || false (to assemble or dissassemble)
+mount.assemble()
+-- or the opposite
+mount.disassemble()
 ```
 
 ### fire
