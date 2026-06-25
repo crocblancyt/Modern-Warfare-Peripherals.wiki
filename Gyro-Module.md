@@ -7,12 +7,14 @@ local gyro = peripheral.find("gyro_module")
 ## Functions
 ### applyImpulse
 ```lua
-gyro.applyImpulse(x: number, y: number, z: number) -- applies the impulse shared across IMPULSE_DURATION * 60 physics ticks)
+gyro.applyImpulse(x: number, y: number, z: number)
+-- applies the impulse shared across IMPULSE_DURATION * 60 physics ticks)
 ```
 
 ### applyTorque
 ```lua
-gyro.applyTorque(x: number, y: number, z: number) -- applies the torque each physics tick
+gyro.applyTorque(x: number, y: number, z: number)
+-- applies the torque each physics tick
 ```
 
 ### applyTargetOmega
