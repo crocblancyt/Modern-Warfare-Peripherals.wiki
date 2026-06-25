@@ -5,49 +5,35 @@ local radar = peripheral.find("radar")
 ```
 
 ## Functions
-### getting angles
+### Getting angles
 ```lua
 local pitch = radar.getPitch()
 local yaw = radar.getYaw()
 ```
 
-### setting angle rates
+### Setting angle rates & Getting max rates
 ```lua
 -- both are limited from -90°/s to 90°/s
 local pitch = radar.setYawSpeed(0) 
 local yaw = radar.setPitchSpeed(0)
+
+local max_yaw_speed = radar.getMaxYawSpeed()
+local max_pitch_speed = radar.getMaxPitchSpeed()
 ```
 
-### radar fov
+### Radar fov, range & gimbal
 ```lua
 local fov = radar.getDishFOV() -- in degrees
+local limit = radar.getPitchLimit() -- in degrees
+local max_range = radar.getMaxRange() -- in blocks
 ```
 
-### scanning
+### Scanning
 ```lua
-local range = 100
-local result = radar.scan(range)
+local result = radar.scan()
 
 result : {
-   {
-      -- rotation from the radar's dish's direction to the detected ship
-      rotation: LuaRotation
-
-      -- distance from min corner to max corner of the detected ship's AABB
-      size: number
-
-      -- speed of the detected ship
-      speed: number
-   },
+   { x: number, y: number, z: number },
    ...
 }
-
-LuaRotation : {
-   getEulerAnglesXYZ() -> {x: number, y: number, z: number}
-   getEulerAnglesYXZ() -> {x: number, y: number, z: number}
-   getEulerAnglesZXY() -> {x: number, y: number, z: number}
-   getEulerAnglesZYX() -> {x: number, y: number, z: number}
-   getQuaternion() -> {w: number, x: number, y: number, z: number}
-}
-
 ```
