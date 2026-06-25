@@ -10,33 +10,41 @@ local manager = peripheral.find("weapons_manager")
 local weapons = manager.scan() -- same range as the ripple block (7 blocks)
 
 weapons : {
-   LuaMissile or LuaCROWS or LuaTGP,
+   LuaOrdnance or LuaCROWS or LuaTGP,
    ...
-}
-
-LuaMissile : {
-   isMissile() -> true
-   getUUID() -> string
-   getMissileId() -> string
-   launch()
 }
 
 LuaCROWS : {
    isCROWS() -> true
    getUUID() -> string
-   fire()
-   turnX(x: number) -- in half degrees
-   turnY(y: number) -- in half degrees
+
+   turnByX(x: number)
+   turnByY(y: number)
+   setXRot(x: number)
+   setYRot(y: number)
+
    getPosition() -> {x: number, y: number, z: number}
    getBelt() -> number
+
+   fire()
+   rangeFind() -> number
+   maxRangeFind() -> number
 }
 
 LuaTGP : {
    isTGP() -> true
    getUUID() -> string
-   turnX(x: number) -- in half degrees
-   turnY(y: number) -- in half degrees
+
+   turnByX(x: number)
+   turnByY(y: number)
+   getXRot() -> number
+   getYRot() -> number
+   
+   getLookAngle() -> {x: number, y: number, z: number}
    getPosition() -> {x: number, y: number, z: number}
+
+   rangeFind() -> number
+   maxRangeFind() -> number
 
    setMode(mode: string)
    getMode() -> string
@@ -45,4 +53,25 @@ LuaTGP : {
    setLazeState(state: boolean)
    getLazeState() -> boolean
 }
+
+LuaOrdnance : {
+   isOrdnance() -> true
+   getUUID() -> string
+   getOrdnanceId() -> string
+   getDataLink() -> LuaDataLink
+   getGNSS() -> LuaGNSS
+   launch()
+}
+
+LuaDataLink : {
+   getPosition() -> {x: number, y: number, z: number}
+   getBearing() -> {x: number, y: number, z: number}
+   setTargetPosition(x: number, y: number, z: number)
+   setTargetVelocity(x: number, y: number, z: number)
+}
+
+LuaGNSS : {
+   setCoordinates(x: number, z: number)
+}
+
 ```
