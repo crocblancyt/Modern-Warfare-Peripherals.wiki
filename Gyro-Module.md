@@ -14,7 +14,7 @@ gyro.applyImpulse(x: number, y: number, z: number)
 ### applyTorque
 ```lua
 gyro.applyTorque(x: number, y: number, z: number)
--- applies the torque each physics tick
+-- applies the torque across each physics tick
 ```
 
 ### applyTargetOmega
