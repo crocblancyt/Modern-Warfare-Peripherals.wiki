@@ -45,9 +45,6 @@ local cooldownLeft = aps.getCooldown() -- set at 5s when fired
 
 ### setting angles
 ```lua
-aps.setYaw(0) -- no limits
-aps.setPitch(0) -- no limits
-
-local x, y, z = 0, 0, 0
-aps.pointAt(x, y, z) -- sets the yaw & pitch accordingly to point at the position
+aps.setYaw(0)
+aps.setPitch(0)
 ```
