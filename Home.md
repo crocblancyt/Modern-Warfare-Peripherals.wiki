@@ -11,3 +11,4 @@ Peripherals
 - [Raycaster](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Raycaster)
 - [Radar](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Radar)
 - [Ripple Block](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Ripple-Block)
+- [Flare Dispenser](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Flare-Dispenser)
