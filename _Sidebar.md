@@ -10,5 +10,6 @@ Peripherals
 - [Gyro Module](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Gyro-Module)
 - [Raycaster](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Raycaster)
 - [Radar](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Radar)
+- [RWR](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/RWR-(Radar-Warning-Receiver))
 - [Ripple Block](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Ripple-Block)
 - [Flare Dispenser](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/Flare-Dispenser)
