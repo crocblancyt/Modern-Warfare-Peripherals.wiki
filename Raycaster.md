@@ -8,7 +8,7 @@ local raycaster = peripheral.find("vector_raycaster")
 ### raycast
 ```lua
 -- dx, dy, dz are from a direction vector (shipyard)
-local result = raycaster.raycast(dx, dy, dz)
+local result = raycaster.raycast(dx, dy, dz, doesEntities)
 
 result:
 {
