@@ -7,31 +7,23 @@ To link a player : sign a book and place it in the lectern
 
 
 ## Functions
+### appendPlain, appendColored, clear
+```lua
+link.appendPlain("plain text here")
+
+--avalaible colors can be found with link.getColors()
+link.appendColored("colored text here", "red")
+
+link.clear() -- removes all stored text
+
+local colors: {string, ..} = link.getColors()
+```
+
 ### status
 ```lua
--- over the hotbar
-link.status(string | LuaMutableComponent)
+-- over the hotbar, it also clears the stored text
+link.status()
 
-link.status("hello world")
-```
-
-### system
-```lua
--- in chat
-link.status(string | LuaMutableComponent)
-
-link.system("hello world")
-```
-
-## LuaMutableComponent
-```lua
-local colors: {string, ..} = link.getColors()
-
-local comp: LuaMutableComponent = link.getComponent()
-
-LuaMutableComponent : {
-   withColored(text: string, color: string) -> LuaMutableComponent
-   withPlain(text: string) -> LuaMutableComponent
-   get() -> LuaMutableComponent
-}
+-- does the same but in chat
+link.system()
 ```
