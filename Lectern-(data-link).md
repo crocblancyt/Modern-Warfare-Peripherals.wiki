@@ -9,10 +9,10 @@ To link a player : sign a book and place it in the lectern
 ## Functions
 ### appendPlain, appendColored, clear
 ```lua
-link.appendPlain("plain text here")
+local success: boolean = link.appendPlain("plain text here")
 
 --avalaible colors can be found with link.getColors()
-link.appendColored("colored text here", "red")
+local success: boolean = link.appendColored("colored text here", "red")
 
 link.clear() -- removes all stored text
 
