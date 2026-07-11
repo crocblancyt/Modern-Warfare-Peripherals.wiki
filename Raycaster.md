@@ -12,9 +12,9 @@ local result = raycaster.raycast(dx, dy, dz, doesEntities)
 
 result:
 {
-   case: "MISS" | "BLOCK" | "SHIP" | "ENTITY",
+   case: "MISS" | "BLOCK" | "SHIP",
 
-   -- if case is "BLOCK", "SHIP" or "ENTITY"
+   -- if case is "BLOCK", "SHIP"
    worldPos : table,
    blockPos : table,
    type : string,
@@ -24,11 +24,7 @@ result:
 
    -- if case is "SHIP"
    shipId : number,
-   shipSlug : string,
-
-   -- if case is "ENTITY"
-   uuid : string
-   health : number | nil
+   shipSlug : string
 }
 
 ```
