@@ -3,7 +3,7 @@
 Peripherals
 - [Cannon Mount](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/Cannon-Mount)
 - [Data Link](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/Lectern-(data-link))
-- [APS Trophy](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/APS-Trophy)
+- [APS](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/APS-Trophy)
 - [MAWs](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/MAWS-(Missile-Approach-Warning-System))
 - [LWs](https://github.com/crocblancyt/Modern-Warfare-Peripherals/wiki/LWS-(Laser-Warning-System))
 - [Weapons Manager](https://github.com/CrocBlancYT/Modern-Warfare-Peripherals/wiki/Weapons-Manager)
