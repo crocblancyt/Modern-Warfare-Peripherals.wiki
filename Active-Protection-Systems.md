@@ -1,4 +1,4 @@
-# APS Trophy
+# APS
 ## How to load
 ```lua
 local aps = peripheral.find("aps")
