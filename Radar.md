@@ -41,7 +41,7 @@ local max_yaw_speed = radar.getMaxYawSpeed()
 local max_pitch_speed = radar.getMaxPitchSpeed()
 ```
 
-## Managing panel size (only for "radar_panel")
+### Managing panel size (only for "radar_panel")
 ```lua
 panel.refresh() -- recalculates the amount of panels
 local amount = panel.getConnectedPanels()
